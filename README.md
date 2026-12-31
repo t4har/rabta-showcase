@@ -1,57 +1,56 @@
-<div align="center">
+<h1 align="center">Rabta · ربطة</h1>
 
-<img src="rabta.png" width="112" alt="Rabta">
+<a href="https://rabta.pro"><picture><source media="(max-width: 600px)" srcset="images/hero-phone.webp"><img src="images/hero.webp" width="100%" alt="Rabta. The loyalty card your customers can't leave at home. A phone shows a café's loyalty card with 8 points out of 10; behind it, the shop's phone with a +1 button for each customer."></picture></a>
 
-# Rabta · ربطة
+<p align="center">
+<br>
+<a href="https://rabta.pro"><img src="images/button-open.webp" height="48" alt="Open rabta.pro"></a>&nbsp;
+<a href="https://rabta.pro/fr/demo"><img src="images/button-demo.webp" height="48" alt="Play the live demo"></a>
+</p>
 
-**The loyalty card your customers can't leave at home.**
+Paper loyalty cards get lost, forgotten, or washed with the jeans. And the shop never learns who came back.
 
-A startup from Algeria 🇩🇿 turning paper stamp cards into something shops can actually grow with.
+**Rabta puts the card on the one thing nobody leaves behind: their phone.** The customer scans a code on the counter and the card opens. No app to install, no password, no plastic.
 
-[**rabta.pro**](https://rabta.pro)
+## One tap at the counter
 
-</div>
+<a href="https://rabta.pro/fr/demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/demo-still.webp"><img src="images/demo.webp" width="100%" alt="Animation of the live demo on two phones. The customer scans the code and gives a first name, the shop accepts, each tap on +1 adds a point to the customer's card, and at five points a free drink bursts onto the screen."></picture></a>
 
----
+From the first scan to the free drink. This is the real demo, and you can [play both sides of the counter yourself](https://rabta.pro/fr/demo) without signing up.
 
-## The problem
+## Every shop gets a card of its own
 
-A paper loyalty card gets lost, forgotten or washed with the jeans. And the shop never learns who came back, or has any way to say "we miss you".
+<picture><source media="(max-width: 600px)" srcset="images/cards-phone.webp"><img src="images/cards.webp" width="100%" alt="Five loyalty cards side by side: a restaurant's glass that fills up, a bakery's stamps, a café's big counter, a hair salon's tickets, and a boutique's gift revealed strip by strip."></picture>
 
-## The idea
+Stamps, tickets, a glass that fills up, a gift revealed bit by bit. The owner picks the style and the colours, and can change them any time.
 
-**Rabta** (ربطة) means a solid link: the one between a shop and its customer.
+## Made to bring people back
 
-A code sits on the counter. The customer scans it and has a card. The team taps once, and the point lands on the customer's phone. No app to install, no password, no plastic.
+<picture><source media="(max-width: 600px)" srcset="images/messages-languages-phone.webp"><img src="images/messages-languages.webp" width="100%" alt="Left: a phone's lock screen with two messages from a café, one saying a gift is waiting. Right: the same loyalty card in French and in Arabic, each laid out in its own reading direction."></picture>
 
-## What it does
+- 💌 **"We miss you" sends itself.** A customer who stops coming can get one message, only if they agreed to receive them.
+- 🤝 **Customers bring friends.** When the friend comes back to buy, both earn points.
+- 📊 **The week at a glance.** Visits, new customers and gifts, readable in seconds.
+- 🖨️ **A counter poster, ready to print.** In the colours of the card, with the shop's name in French or Arabic.
+- 🔒 **A first name is all it asks.** No phone number, no address, no birth date. No other shop can see your customers.
 
-- ⚡ **One-tap counter.** Built to be faster than a paper stamp, even at rush hour.
-- 🎁 **Stamps and gifts.** The customer sees exactly how close the next reward is.
-- 🔔 **Messages on the lock screen.** Bring people back with a notification, not a paid SMS.
-- 🎨 **A card that looks like the shop.** Styles, colours and seasonal designs.
-- 📊 **Numbers an owner can read.** Who came, who returned, what worked.
-- 🌍 **Arabic and French, as equals.** Real right-to-left, designed for both from the start.
-- 🔒 **Privacy by design.** A first name is enough: no phone number, no birth date.
+## Why "Rabta"
 
-## Made for
+<picture><source media="(max-width: 600px)" srcset="images/mark-phone.webp"><img src="images/mark.webp" width="100%" alt="The Rabta mark explained. The round dot is the customer, the square dot is the shop, and the letter holds the two together."></picture>
 
-Cafés · bakeries · barbers · salons · boutiques, and any shop where the same faces come back.
+In Arabic, **ربطة** is a solid link, and also the knot you tie to make something hold. The logo is the last letter of the word.
 
-## Under the hood
+## Where it stands
 
-**Next.js · React · TypeScript · Supabase (Postgres) · Tailwind CSS**
+🚀 **Live and early.** Rabta is a young startup from Algeria 🇩🇿 in its pilot phase, built by a solo founder with [Claude](https://claude.com/claude-code) as co-pilot. The first month is free for shops, no bank card needed.
 
-Points can only change inside the database, every shop's data is walled off with row-level security, and the history is never rewritten.
-
-## Status
-
-🚀 **Early stage, soft launch.** Built by a solo founder, with [Claude](https://claude.com/claude-code) as co-pilot.
-
----
-
-<div align="center">
-
-**Small shops deserve the tools big chains have.**
-
-</div>
+<p align="center">
+<br>
+<a href="https://rabta.pro"><img src="rabta.png" width="72" alt="Rabta"></a>
+<br><br>
+<b>Small shops deserve the tools big chains have.</b>
+<br>
+<a href="https://rabta.pro">rabta.pro</a> in <a href="https://rabta.pro/fr">Français</a> or <a href="https://rabta.pro/ar">العربية</a>
+<br><br>
+<sub>The shops and customers in these pictures are made up. This repository presents Rabta; its code is private.</sub>
+</p>
